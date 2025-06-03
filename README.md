@@ -35,9 +35,9 @@ I'm a student at **ACLEDA University** and a passionate developer interested in 
 ---
 
 ## 📫 How to Reach Me
-- Email: [your email here]  
-- Telegram: [@your_username]  
-- LinkedIn: [your LinkedIn profile, if available]
+- Email: [vannavanny764@mail.com]  
+- Telegram: [@vannysan404]  
+- LinkedIn: [https://linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=vanna-vanny-5b811829b]
 
 ---
 
