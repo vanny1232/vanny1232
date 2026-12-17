@@ -6,7 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-vanny1232-181717?style=for-the-badge&logo=github)](https://github.com/vanny1232)
 [![Main UI Account](https://img.shields.io/badge/Angkor_UI-@vanny33-f59e0b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vanny33)
-[![Telegram](https://img.shields.io/badge/Telegram-@vannysan404-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vannysan404)
+[![Telegram](https://img.shields.io/badge/Telegram-@VannaVanny_MDC-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/VannaVanny_MDC)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vanna_Vanny-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=vanna-vanny-5b811829b)
 
 </div>
@@ -70,7 +70,7 @@
 
 ### 📫 How to Reach Me
 - 📧 Email: [vannavanny764@mail.com](mailto:vannavanny764@mail.com)
-- 💬 Telegram: [@vannysan404](https://t.me/vannysan404)
+- 💬 Telegram: [@VannaVanny_MDC](https://t.me/VannaVanny_MDC)
 - 🔗 LinkedIn: [Vanna Vanny](https://linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=vanna-vanny-5b811829b)
 
 ### 😄 Fun Facts
